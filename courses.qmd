@@ -74,5 +74,7 @@ This is a continuation of the Introduction course, where we will dive deeper int
 - mediation analysis
 
 
-
-![](images/logo_eurocim.png){fig-align="center" width=30%}
+::: {style="text-align: center;"}
+![](images/logo_eurocim.png){height=400px}
+![](images/sfds_logo.png){height=60px}
+:::

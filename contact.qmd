@@ -10,4 +10,7 @@ subtitle: "EUROPEAN CAUSAL INFERENCE MEETING</br> Contact"
 [Bluesky profile](https://bsky.app/profile/eurocim.bsky.social)
 
 
-![](images/logo_eurocim.png){fig-align="center" width=30%}
+::: {style="text-align: center;"}
+![](images/logo_eurocim.png){height=400px}
+![](images/sfds_logo.png){height=60px}
+:::
