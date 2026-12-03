@@ -38,6 +38,10 @@ For sponsorship inquiries, please [contact the organizers](mailto:eurocim2027@in
 
 [![MAP5](images/sponsors/map5.png){height=90px}](https://map5.mi.parisdescartes.fr/)
 
+[![Inria](images/sponsors/inr_logo_rouge.jpg){height=90px}](https://www.inria.fr/fr)
+
+[![PreMeDICaL](images/sponsors/premedical.png){height=90px}](https://team.inria.fr/premedical/)
+
 :::
 
 ### Gold
@@ -52,10 +56,6 @@ For sponsorship inquiries, please [contact the organizers](mailto:eurocim2027@in
 
 ::: {layout-ncol=3}
 
-
-[![Inria](images/sponsors/inr_logo_rouge.jpg){height=75px}](https://www.inria.fr/fr)
-
-[![PreMeDICaL](images/sponsors/premedical.png){height=75px}](https://team.inria.fr/premedical/)
 
 [![RT Math Bio Santé](images/sponsors/rtmathbiosante.png){height=75px}](https://math-bio-sante.math.cnrs.fr/)
 
